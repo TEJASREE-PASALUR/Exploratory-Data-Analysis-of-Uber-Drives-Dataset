@@ -90,3 +90,10 @@ Visualizations created:
 
 ```bash
 git clone https://github.com/your-username/uber-drives-eda-python.git
+pip install pandas numpy matplotlib seaborn
+Uber_EDA_Project.ipynb
+Uber-EDA-Project/
+│
+├── Uber_EDA_Project.ipynb
+├── uber_drives.csv
+├── README.md
